@@ -1,0 +1,2 @@
+## Git/GitHub Usage Notes:
+It seems since we have been working from a server it is harder to update gh-pages brunch directly from the local computer. Even trying from the terminal has not been working. The work around I came across has been to update ```gh-pages``` from GitHub online by sending a pull request using the Green button. 
