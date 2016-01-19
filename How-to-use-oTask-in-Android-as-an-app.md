@@ -1,0 +1,4 @@
+1. From your mobile's browser visit: [oTask.bups.co](http://bappygolder.github.io/oTask/Project-Source/#/taskView) [We are using Google Chrome browser]
+2. Click on the option button (the location of the button may vary based on your handset. It's often on the top right hand side of the browser, the three dots).
+3. From the option list choose **Add to Home screen**. This will add the app on the home screen of your Mobile phone. 
+4. Now you can use the app directly from your phone's home screen. 
