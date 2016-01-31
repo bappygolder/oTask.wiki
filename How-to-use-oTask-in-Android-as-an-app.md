@@ -14,11 +14,11 @@
 
 ![](https://raw.githubusercontent.com/bappygolder/oTask/master/Resources/Screen%20Shots/Used%20for%20Tutorial/2016-01-20_0116.png)
 
-3. Press "Add"
+### 3. Press "Add"
 
 ![](https://raw.githubusercontent.com/bappygolder/oTask/master/Resources/Screen%20Shots/Used%20for%20Tutorial/2016-01-20_0117.png)
 
-4. Now close the browser and you should be able to use oTask from your home screen.
+### 4. Now close the browser and you should be able to use oTask from your home screen.
 
 ![](https://raw.githubusercontent.com/bappygolder/oTask/master/Resources/Screen%20Shots/Used%20for%20Tutorial/2016-01-20_0118.png)
 
