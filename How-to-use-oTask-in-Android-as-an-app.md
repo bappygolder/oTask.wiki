@@ -2,9 +2,9 @@
 
 ![](https://raw.githubusercontent.com/bappygolder/oTask/master/Resources/Screen%20Shots/Used%20for%20Tutorial/2016-01-19_2252.png)
 
-1. Then visit: [oTask.bups.co](https://raw.githubusercontent.com/bappygolder/oTask/master/Resources/Screen%20Shots/Used%20for%20Tutorial/2016-01-20_0111.png]
+1. Then visit: [oTask.bups.co](http://bappygolder.github.io/oTask/Project-Source/#/taskView)
 
-![](https://raw.githubusercontent.com/bappygolder/oTask/master/Resources/Screen%20Shots/Used%20for%20Tutorial/2016-01-19_2252.png)
+![](https://raw.githubusercontent.com/bappygolder/oTask/master/Resources/Screen%20Shots/Used%20for%20Tutorial/2016-01-20_0111.png)
 
 2. Click on the option button (the location of the button may vary based on your handset. It's often on the top right hand side of the browser, the three dots).
 ![](https://raw.githubusercontent.com/bappygolder/oTask/master/Resources/Screen%20Shots/Used%20for%20Tutorial/2016-01-19_2252.png)
